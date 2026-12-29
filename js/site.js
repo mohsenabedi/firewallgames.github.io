@@ -7,12 +7,8 @@
   var ART = 'images/internet-please/svg/';
   var ICONS = 'images/internet-please/icons.svg#';
   var SVGNS = 'http://www.w3.org/2000/svg';
-  var PACKETS = [
-    ['video', 'Video'], ['live-stream', 'Live stream'], ['social-photo', 'Social photos'], ['short-video', 'Short videos'],
-    ['microblog', 'Microblogs'], ['messaging', 'Messaging'], ['video-call', 'Video calls'], ['music', 'Music'],
-    ['shopping', 'Shopping'], ['news', 'News'], ['web', 'Web'], ['gaming-pad', 'Pad gaming'],
-    ['gaming-console', 'Console gaming'], ['gaming-handheld', 'Handheld gaming'], ['gaming-arcade', 'Arcade gaming'], ['gaming-pc', 'PC gaming']
-  ];
+  var PACKETS = ['video', 'live-stream', 'social-photo', 'short-video', 'microblog', 'messaging', 'video-call', 'music',
+    'shopping', 'news', 'web', 'gaming-pad', 'gaming-console', 'gaming-handheld', 'gaming-arcade', 'gaming-pc'].map(function (n) { return [n]; });
 
   var theme = function () { return root.getAttribute('data-theme') === 'dusk' ? 'dusk' : 'day'; };
   var themed = function (src) { return src.replace(/-(day|dusk)\.svg$/, '-' + theme() + '.svg'); };
@@ -95,13 +91,6 @@
       tube.appendChild(track);
     });
 
-    // ---------- packet grid ----------
-    document.querySelectorAll('[data-packets]').forEach(function (grid) {
-      grid.innerHTML = PACKETS.map(function (p) {
-        return '<div class="packet mat fiber"><img src="' + ART + 'packets/packet-' + p[0] + '-day.svg" data-themed alt="" width="46" height="28" loading="lazy"><span>' + p[1] + '</span></div>';
-      }).join('');
-    });
-
     applyThemeArt();
 
     // ---------- cities carousel ----------
@@ -146,7 +135,7 @@
           hdr.classList.toggle('on-dark', under && theme() === 'day' && q >= 0.5);
           hdr.classList.toggle('on-light', under && theme() === 'dusk' && q < 0.5);
         }
-        var idx = p < 0.33 ? 0 : p < 0.66 ? 1 : 2;
+        var idx = p < 0.25 ? 0 : p < 0.5 ? 1 : p < 0.75 ? 2 : 3;
         if (idx !== last) {
           lines.forEach(function (l, i) { l.classList.toggle('on', i === idx); });
           last = idx;
@@ -165,24 +154,6 @@
     var fc = document.querySelector('[data-ftr-cable]');
     if (fc) footerCable(fc);
 
-    // ---------- newsletter ----------
-    document.querySelectorAll('[data-newsletter]').forEach(function (form) {
-      var status = form.querySelector('.form-status');
-      var say = function (msg, kind) { status.textContent = msg; status.className = 'form-status' + (kind ? ' ' + kind : ''); };
-      form.addEventListener('submit', function (e) {
-        e.preventDefault();
-        say('Sending...', null);
-        fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
-          .then(function (res) {
-            if (res.ok) { say('You are on the list. Watch your inbox.', 'success'); form.reset(); return; }
-            return res.json().then(function (d) {
-              say(d && d.errors && d.errors.length ? d.errors.map(function (x) { return x.message; }).join(' ') : 'That did not work. Please try again.', 'error');
-            }, function () { say('That did not work. Please try again.', 'error'); });
-          })
-          .catch(function () { say('No connection. Please check your internet and try again.', 'error'); });
-      });
-    });
-
     // ---------- board ----------
     var board = document.querySelector('[data-board]');
     if (board) townBoard(board);
@@ -191,17 +162,17 @@
     var gallery = document.querySelector('[data-gallery]');
     if (gallery) lightbox(gallery);
 
-    // ---------- mood / state switchers ----------
-    document.querySelectorAll('[data-switch]').forEach(function (seg) {
-      var target = document.querySelector(seg.getAttribute('data-switch'));
-      seg.addEventListener('click', function (e) {
-        var b = e.target.closest('button');
-        if (!b) return;
-        seg.querySelectorAll('button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
-        var v = b.getAttribute('data-v');
-        target.querySelectorAll('img[data-base]').forEach(function (img) {
-          img.src = ART + img.getAttribute('data-base').replace('{v}', v ? '-' + v : '') + '-' + theme() + '.svg';
-        });
+    // ---------- press kit: copy a description ----------
+    document.querySelectorAll('[data-copy-from]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var src = document.getElementById(b.getAttribute('data-copy-from'));
+        if (!src) return;
+        var done = function () {
+          var was = b.lastChild.textContent;
+          b.lastChild.textContent = 'Copied';
+          setTimeout(function () { b.lastChild.textContent = was; }, 1400);
+        };
+        if (navigator.clipboard) navigator.clipboard.writeText(src.textContent.trim()).then(done, function () {});
       });
     });
   });
@@ -348,12 +319,12 @@
     image('devices/switch-t1-normal', S[0], S[1], 236, 118);
 
     var HOMES = [
-      { id: 'a', kind: 'house-normal', name: 'house', at: [150, 245], leg: [I, [150, 245]], via: [I, [150, 245]], taste: ['video', 'music', 'messaging', 'social-photo', 'web'], online: true },
-      { id: 'b', kind: 'house-light', name: 'cottage', at: [430, 662], leg: [R, [430, 662]], via: [I, R, [430, 662]], taste: ['news', 'web', 'messaging', 'music'], online: true },
-      { id: 'c', kind: 'internet-cafe', name: 'game café', at: [690, 470], leg: [R, [690, 470]], via: [I, R, [690, 470]], taste: ['gaming-pc', 'gaming-arcade', 'gaming-pad', 'gaming-handheld', 'gaming-console'] },
-      { id: 'd', kind: 'house-heavy', name: 'big house', at: [700, 280], leg: [S, [700, 280]], via: [I, R, S, [700, 280]], taste: ['video', 'live-stream', 'gaming-console', 'short-video'] },
-      { id: 'e', kind: 'office', name: 'office', at: [270, 280], leg: [S, [270, 280]], via: [I, R, S, [270, 280]], taste: ['video-call', 'messaging', 'web', 'video-call'] },
-      { id: 'f', kind: 'house-normal', name: 'house', at: [290, 662], leg: [I, [150, 585], [290, 585], [290, 662]], via: [I, [150, 585], [290, 585], [290, 662]], taste: ['video', 'shopping', 'social-photo', 'music'] }
+      { id: 'a', kind: 'house-normal', name: 'house', at: [150, 245], leg: [I, [150, 245]], via: [I, [150, 245]], online: true },
+      { id: 'b', kind: 'house-light', name: 'cottage', at: [430, 662], leg: [R, [430, 662]], via: [I, R, [430, 662]], online: true },
+      { id: 'c', kind: 'internet-cafe', name: 'game café', at: [690, 470], leg: [R, [690, 470]], via: [I, R, [690, 470]] },
+      { id: 'd', kind: 'house-heavy', name: 'big house', at: [700, 280], leg: [S, [700, 280]], via: [I, R, S, [700, 280]] },
+      { id: 'e', kind: 'office', name: 'office', at: [270, 280], leg: [S, [270, 280]], via: [I, R, S, [270, 280]] },
+      { id: 'f', kind: 'house-normal', name: 'house', at: [290, 662], leg: [I, [150, 585], [290, 585], [290, 662]], via: [I, [150, 585], [290, 585], [290, 662]] }
     ];
 
     var count = { coins: 0, homes: 0, packets: 0 };
@@ -444,7 +415,7 @@
     var packets = [];
     var send = function (h) {
       var up = Math.random() < 0.22;
-      var type = h.taste[Math.floor(Math.random() * h.taste.length)];
+      var type = PACKETS[Math.floor(Math.random() * PACKETS.length)][0];
       var img = el('image', { href: themed(ART + 'packets/packet-' + type + '-day.svg'), 'data-themed': '', width: 40, height: 24 }, gPk);
       packets.push({ h: h, n: img, s: 0, up: up, v: 240 + Math.random() * 60 });
     };

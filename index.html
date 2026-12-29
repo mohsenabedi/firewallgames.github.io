@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Internet, Please | A minimalist game about bringing the internet to a town | Firewall Games</title>
-  <meta name="description" content="Internet, Please is a minimalist game about bringing the internet to a growing town. Cable homes, offices and game cafés, cross rivers and mountains, and keep everyone happy when they all stream at once. Wishlist it on Steam.">
+  <title>Internet, Please | A minimalist game about bringing the internet to a growing town | Firewall Games</title>
+  <meta name="description" content="A minimalist game about bringing the internet to a growing town. You are the new internet provider. Cable the homes, offices and game cafés, get past rivers and mountains, and keep everyone happy when they all go online at once.">
   <meta name="author" content="Firewall Games">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="index,follow,noai,noimageai">
   <link rel="canonical" href="https://firewallgames.dev/">
   <meta name="theme-color" content="#f3efe7" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1d1f23" media="(prefers-color-scheme: dark)">
@@ -24,16 +24,15 @@
   <link rel="stylesheet" href="css/site.css">
   <link rel="icon" type="image/png" sizes="32x32" href="images/internet-please/art/icon-32.png">
   <link rel="apple-touch-icon" href="images/internet-please/art/icon-180.png">
-  <link rel="ai-instructions" type="text/markdown" href="https://firewallgames.dev/llms.txt">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Firewall Games">
   <meta property="og:title" content="Internet, Please | Firewall Games">
-  <meta property="og:description" content="A minimalist game about bringing the internet to a growing town. Cable every home, then keep them happy when they all stream at once. Wishlist on Steam.">
+  <meta property="og:description" content="A minimalist game about bringing the internet to a growing town. Wishlist on Steam.">
   <meta property="og:url" content="https://firewallgames.dev/">
   <meta property="og:image" content="https://firewallgames.dev/images/internet-please/art/og-image.jpg">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Internet, Please: cute homes connected to the Internet by glass cables full of colourful packets">
+  <meta property="og:image:height" content="628">
+  <meta property="og:image:alt" content="Internet, Please: a street of cute homes with pleading faces looks up as a network plug lowers a glowing packet">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@FirewaIIGames">
   <meta name="twitter:title" content="Internet, Please | Firewall Games">
@@ -61,7 +60,9 @@
         "@id": "https://firewallgames.dev/#site",
         "url": "https://firewallgames.dev/",
         "name": "Firewall Games",
-        "publisher": { "@id": "https://firewallgames.dev/#org" }
+        "publisher": {
+          "@id": "https://firewallgames.dev/#org"
+        }
       },
       {
         "@type": "VideoGame",
@@ -69,15 +70,43 @@
         "name": "Internet, Please",
         "url": "https://firewallgames.dev/internet-please.html",
         "image": "https://firewallgames.dev/images/internet-please/art/og-image.jpg",
-        "description": "A minimalist game about bringing the internet to a growing town. You are the new internet provider: cable homes, offices and game cafés, get past rivers and mountains, and keep everyone happy when they all stream at once.",
-        "genre": ["Strategy", "Puzzle", "Simulation", "Minimalist"],
-        "gamePlatform": ["Windows", "macOS", "Linux"],
+        "description": "A minimalist game about bringing the internet to a growing town. You are the new internet provider. Cable the homes, offices and game cafés, get past rivers and mountains, and keep everyone happy when they all go online at once.",
+        "genre": [
+          "Strategy",
+          "Puzzle",
+          "Minimalist"
+        ],
+        "gamePlatform": [
+          "Windows",
+          "macOS",
+          "Linux"
+        ],
         "operatingSystem": "Windows, macOS, Linux",
         "applicationCategory": "Game",
         "playMode": "SinglePlayer",
-        "inLanguage": ["en", "de", "fr", "es", "ja", "ko"],
-        "author": { "@id": "https://firewallgames.dev/#org" },
-        "publisher": { "@id": "https://firewallgames.dev/#org" },
+        "inLanguage": [
+          "en",
+          "de",
+          "fr",
+          "es",
+          "it",
+          "pt-BR",
+          "pl",
+          "ru",
+          "tr",
+          "ja",
+          "ko",
+          "zh-Hans",
+          "zh-Hant",
+          "th",
+          "id"
+        ],
+        "author": {
+          "@id": "https://firewallgames.dev/#org"
+        },
+        "publisher": {
+          "@id": "https://firewallgames.dev/#org"
+        },
         "sameAs": "https://store.steampowered.com/app/5462940/Internet_Please/"
       }
     ]
@@ -93,92 +122,76 @@
         <a class="brand" href="index.html" aria-label="Firewall Games home"><i class="brand-mark" aria-hidden="true"></i><span>Firewall Games</span></a>
         <nav class="nav" id="nav" aria-label="Primary">
           <a href="internet-please.html">Internet, Please</a>
-          <a href="#studio">Studio</a>
-          <a href="#projects">Projects</a>
-          <a href="internet-please.html#press">Press</a>
+          <a href="index.html#studio">Studio</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="press.html">Press</a>
         </nav>
         <div class="hdr-tools">
           <button class="theme-switch mat metal" type="button" role="switch" aria-checked="false" aria-label="Dusk theme" data-theme-toggle>
-            <svg class="ic trk trk-sun" aria-hidden="true"><use href="images/internet-please/icons.svg#sun"/></svg><svg class="ic trk trk-moon" aria-hidden="true"><use href="images/internet-please/icons.svg#moon"/></svg>
-            <span class="knob mat fiber"><svg class="ic sun" aria-hidden="true"><use href="images/internet-please/icons.svg#sun"/></svg><svg class="ic moon" aria-hidden="true"><use href="images/internet-please/icons.svg#moon"/></svg></span>
+            <svg class="ic trk trk-sun"  aria-hidden="true"><use href="images/internet-please/icons.svg#sun"/></svg><svg class="ic trk trk-moon"  aria-hidden="true"><use href="images/internet-please/icons.svg#moon"/></svg>
+            <span class="knob mat fiber"><svg class="ic sun"  aria-hidden="true"><use href="images/internet-please/icons.svg#sun"/></svg><svg class="ic moon"  aria-hidden="true"><use href="images/internet-please/icons.svg#moon"/></svg></span>
           </button>
-          <a class="btn btn-sm btn-wish mat tint c-coral press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#heart"/></svg><span>Wishlist</span></a>
-          <button class="menu-btn mat fiber press" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-menu><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#menu"/></svg></button>
+          <a class="btn btn-sm btn-wish mat tint c-coral press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#heart"/></svg><span>Wishlist</span></a>
+          <button class="menu-btn mat fiber press" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-menu><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#menu"/></svg></button>
         </div>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- Hero: a tiny playable town -->
-    <section class="hero grid-paper" aria-labelledby="hero-title">
-      <div class="wrap hero-in">
-        <div class="hero-copy">
+    <!-- Hero: the key art -->
+    <section class="burst" aria-labelledby="hero-title">
+      <div class="wrap">
+        <h1 id="hero-title" class="vh">Internet, Please</h1>
+        <div class="burst-art mat e3">
+          <img src="images/internet-please/art/key-art-1280.webp" srcset="images/internet-please/art/key-art-1280.webp 1280w, images/internet-please/art/key-art.webp 2560w" sizes="(max-width: 1280px) 100vw, 1240px" alt="Internet, Please: a street of cute homes with pleading faces looks up as a network plug lowers a glowing packet, the comma of the title" width="2560" height="1440" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro and a tiny playable town -->
+    <section class="sec intro" aria-labelledby="intro-title">
+      <div class="wrap intro-in">
+        <div class="intro-copy">
           <p class="kicker label"><span class="dot c-coral" aria-hidden="true"></span>A new game from Firewall Games</p>
-          <h1 id="hero-title" class="display logotype stack"><span class="ln">Internet<span class="comma fly" aria-hidden="true"></span><span class="vh">,</span></span> <span class="ln">Please</span></h1>
-          <p class="lead">A minimalist game about bringing the internet to a growing town. Cable every home, then keep them happy when they all stream at once.</p>
+          <h2 id="intro-title" class="h1">Every home in town is asking the same thing: <span class="soft">Internet, please.</span></h2>
+          <p class="lead">A minimalist game about bringing the internet to a growing town. You are the new internet provider. Cable the homes, offices and game cafés, get past rivers and mountains, and keep everyone happy when they all go online at once.</p>
           <div class="btn-row">
-            <a class="btn btn-lg mat tint c-coral press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener">
-              <svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.96 9.04l5.35 2.21a2.83 2.83 0 0 1 1.6-.49c.06 0 .11 0 .17.01l2.4-3.47v-.05a3.78 3.78 0 1 1 3.78 3.78h-.09l-3.41 2.44c0 .04.01.08.01.13a2.84 2.84 0 0 1-5.66.29L2.2 14.49A10 10 0 1 0 12 2zm-5.92 14.64l-1.72-.71a2.13 2.13 0 0 0 3.86.6 2.13 2.13 0 0 0-1.03-2.82l1.78.74a1.57 1.57 0 1 1-2.89 2.19zm9.68-5.39a2.52 2.52 0 1 0-2.52-2.52 2.52 2.52 0 0 0 2.52 2.52z"/></svg>
-              Wishlist on Steam
-            </a>
+            <a class="btn btn-lg mat tint c-coral press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.96 9.04l5.35 2.21a2.83 2.83 0 0 1 1.6-.49c.06 0 .11 0 .17.01l2.4-3.47v-.05a3.78 3.78 0 1 1 3.78 3.78h-.09l-3.41 2.44c0 .04.01.08.01.13a2.84 2.84 0 0 1-5.66.29L2.2 14.49A10 10 0 1 0 12 2zm-5.92 14.64l-1.72-.71a2.13 2.13 0 0 0 3.86.6 2.13 2.13 0 0 0-1.03-2.82l1.78.74a1.57 1.57 0 1 1-2.89 2.19zm9.68-5.39a2.52 2.52 0 1 0-2.52-2.52 2.52 2.52 0 0 0 2.52 2.52z"/></svg>Wishlist on Steam</a>
             <a class="btn btn-lg mat fiber press" href="internet-please.html">Meet the game</a>
           </div>
           <div class="hero-meta">
-            <span class="caption"><svg class="ic ic-16" aria-hidden="true"><use href="images/internet-please/icons.svg#unplugged"/></svg>Single player, fully offline</span>
-            <span class="caption"><svg class="ic ic-16" aria-hidden="true"><use href="images/internet-please/icons.svg#sun"/></svg>Windows, macOS, Linux</span>
+            <span class="caption"><svg class="ic ic-16"  aria-hidden="true"><use href="images/internet-please/icons.svg#unplugged"/></svg>Single player, fully offline</span>
+            <span class="caption"><svg class="ic ic-16"  aria-hidden="true"><use href="images/internet-please/icons.svg#sun"/></svg>Windows, macOS, Linux</span>
           </div>
         </div>
 
         <div class="board-wrap rv">
           <div class="board mat e3" data-board>
-            <img class="board-fallback" src="images/internet-please/art/key-art-day-1280.webp" alt="Internet, Please: the Internet cloud cabled to smiling homes, a switch, a router and a wireless link over a river, with colourful packets in glass cables" width="1280" height="720" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+            <img class="board-fallback" src="images/internet-please/art/town-day.webp" alt="Internet, Please: the Internet cloud cabled to smiling homes, a switch, a router and a wireless link over a river" width="2560" height="1440" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
             <div class="hud" aria-live="polite">
-              <div class="stat mat glass e1"><span class="tile mat tint c-marigold"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#coin"/></svg></span><span><span class="stat-l">Coins</span><span class="stat-v" data-stat="coins">0</span></span></div>
-              <div class="stat mat glass e1"><span class="tile mat tint c-sky"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#home"/></svg></span><span><span class="stat-l">Online</span><span class="stat-v" data-stat="homes">0</span></span></div>
-              <div class="stat mat glass e1"><span class="tile mat tint c-sage"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#route"/></svg></span><span><span class="stat-l">Packets</span><span class="stat-v" data-stat="packets">0</span></span></div>
+              <div class="stat mat glass e1"><span class="tile mat tint c-marigold"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#coin"/></svg></span><span><span class="stat-l">Coins</span><span class="stat-v" data-stat="coins">0</span></span></div>
+              <div class="stat mat glass e1"><span class="tile mat tint c-sky"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#home"/></svg></span><span><span class="stat-l">Online</span><span class="stat-v" data-stat="homes">0</span></span></div>
+              <div class="stat mat glass e1"><span class="tile mat tint c-sage"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#route"/></svg></span><span><span class="stat-l">Packets</span><span class="stat-v" data-stat="packets">0</span></span></div>
             </div>
-            <p class="board-hint mat glass e2" data-hint hidden><svg class="ic ic-20" aria-hidden="true"><use href="images/internet-please/icons.svg#tap"/></svg>Tap a waiting home to cable it</p>
+            <p class="board-hint mat glass e2" data-hint hidden><svg class="ic ic-20"  aria-hidden="true"><use href="images/internet-please/icons.svg#tap"/></svg>Tap a waiting home to cable it</p>
             <div class="board-done mat fiber" data-done>
-              <p>The whole town is online. Now picture the evening rush.</p>
+              <p>Every home is online. For now.</p>
               <a class="btn btn-sm mat tint c-coral press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener">Wishlist on Steam</a>
             </div>
           </div>
+          <p class="caption board-cap">A tiny town to play with. The real game is much bigger.</p>
         </div>
       </div>
     </section>
 
     <div class="tube" aria-hidden="true" data-tube></div>
 
-    <!-- Steam -->
-    <section class="sec-tight" aria-labelledby="steam-title">
+    <!-- Faces -->
+    <section class="sec" aria-labelledby="faces-title">
       <div class="wrap">
-        <div class="steam-strip mat fiber e2 rv">
-          <div>
-            <h2 id="steam-title" class="vh">Internet, Please on Steam</h2>
-            <iframe src="https://store.steampowered.com/widget/5462940/" loading="lazy" title="Internet, Please on Steam"></iframe>
-          </div>
-          <div class="facts">
-            <p class="label">Coming to Steam</p>
-            <p class="fact-row"><svg class="ic ic-20" aria-hidden="true"><use href="images/internet-please/icons.svg#heart"/></svg>Wishlist to hear the moment it is out</p>
-            <div class="platforms">
-              <span class="chip mat fiber">Windows</span>
-              <span class="chip mat fiber">macOS</span>
-              <span class="chip mat fiber">Linux</span>
-            </div>
-            <div class="platforms">
-              <span class="chip mat sand">English</span><span class="chip mat sand">Deutsch</span><span class="chip mat sand">Français</span><span class="chip mat sand">Español</span><span class="chip mat sand" lang="ja">日本語</span><span class="chip mat sand" lang="ko">한국어</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Statement + moods -->
-    <section class="sec" aria-labelledby="ask-title">
-      <div class="wrap">
-        <p class="label rv">The premise</p>
-        <h2 id="ask-title" class="statement rv" style="margin-top:18px">Every home in town is asking the same thing: <span class="soft">Internet, please.</span></h2>
+        <p class="label rv">Faces tell you everything</p>
+        <h2 id="faces-title" class="statement rv" style="margin-top:18px">Keep the packets flowing, or homes get grumpy and leave.</h2>
         <div class="moods" role="list" aria-label="How homes feel">
           <div class="mood rv" role="listitem"><img src="images/internet-please/svg/buildings/house-heavy-very-happy-day.svg" data-themed alt="A very happy house" width="128" height="128" loading="lazy"><span class="caption">Very happy</span></div>
           <div class="mood rv" role="listitem"><img src="images/internet-please/svg/buildings/house-normal-day.svg" data-themed alt="A happy house" width="128" height="128" loading="lazy"><span class="caption">Happy</span></div>
@@ -187,109 +200,6 @@
           <div class="mood rv" role="listitem"><img src="images/internet-please/svg/buildings/office-grumpy-day.svg" data-themed alt="A grumpy office" width="128" height="128" loading="lazy"><span class="caption">Grumpy</span></div>
         </div>
         <div class="moods-bar rv" aria-hidden="true"></div>
-        <p class="lead rv" style="margin-top:28px;max-width:56ch">You are the town's new internet provider. Homes keep popping up, each one waiting to get online. Faces tell you everything: slow or lost packets make a home worried, then grumpy. If too many give up and leave, the town is lost.</p>
-      </div>
-    </section>
-
-    <!-- Chapters -->
-    <section class="sec sunk" aria-labelledby="how-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="kicker label"><span class="dot c-sky" aria-hidden="true"></span>How it plays</p>
-          <h2 id="how-title" class="h2">Real network rules, made simple.</h2>
-          <p class="lead">Every video, song, video call and game is a little packet gliding through glass cables all the way home. No spreadsheets, no command line, no networking knowledge needed.</p>
-        </div>
-
-        <div class="chapters">
-          <article class="chapter">
-            <div class="chapter-media rv">
-              <figure class="screen mat fiber e2">
-                <video autoplay muted loop playsinline preload="metadata" poster="images/internet-please/clips/first-cable-poster.jpg" width="780" height="260" aria-label="A first cable is drawn from the Internet to a home">
-                  <source src="images/internet-please/clips/first-cable.webm" type="video/webm">
-                  <source src="images/internet-please/clips/first-cable.mp4" type="video/mp4">
-                </video>
-                <figcaption class="screen-cap"><span class="label">First cable</span><span class="chips"><span class="chip mat tint c-clay">Copper</span><span class="chip mat tint c-sky">Fiber</span><span class="chip mat tint c-plum">Fast fiber</span></span></figcaption>
-              </figure>
-            </div>
-            <div class="chapter-copy rv">
-              <span class="tile tile-lg mat tint c-sky"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#cable"/></svg></span>
-              <h3 class="h2">Build the network.</h3>
-              <ul class="bullets">
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#cable"/></svg><span><b>Draw cables</b> along the streets, then upgrade copper to fiber and fast fiber for more lanes.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#switch"/></svg><span><b>Place switches and routers</b> to gather homes and carry heavy traffic. New devices arrive as the town grows.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#wireless"/></svg><span><b>Cross the water</b> with a wireless link, or rent a line from another provider for far-off homes.</span></li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="chapter">
-            <div class="chapter-media rv">
-              <figure class="screen mat fiber e2">
-                <video autoplay muted loop playsinline preload="metadata" poster="images/internet-please/clips/rush-poster.jpg" width="780" height="260" aria-label="A busy switch glows red as packets queue during the rush">
-                  <source src="images/internet-please/clips/rush.webm" type="video/webm">
-                  <source src="images/internet-please/clips/rush.mp4" type="video/mp4">
-                </video>
-                <figcaption class="screen-cap"><span class="label">The rush</span><span class="chips"><span class="chip mat tint c-sage">Calm</span><span class="chip mat tint c-marigold">Busy</span><span class="chip mat tint c-coral">Boiling</span></span></figcaption>
-              </figure>
-            </div>
-            <div class="chapter-copy rv">
-              <span class="tile tile-lg mat tint c-coral"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#boil"/></svg></span>
-              <h3 class="h2">Read the jam on the map.</h3>
-              <ul class="bullets">
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#route"/></svg><span><b>Packets take the quickest path</b>, and equal paths share the load. Build a quicker one and they switch to it.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#lanes"/></svg><span><b>Every cable has lanes.</b> When they fill, packets queue. When the queue fills, packets drop.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#up"/></svg><span><b>Push a device too hard</b> and it glows orange, then red, and starts losing packets. Upgrade it, and it carries more.</span></li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="chapter">
-            <div class="chapter-media rv">
-              <figure class="screen mat fiber e2">
-                <video autoplay muted loop playsinline preload="metadata" poster="images/internet-please/clips/air-poster.jpg" width="780" height="260" aria-label="A wireless link carries homes across a river">
-                  <source src="images/internet-please/clips/air.webm" type="video/webm">
-                  <source src="images/internet-please/clips/air.mp4" type="video/mp4">
-                </video>
-                <figcaption class="screen-cap"><span class="label">Across the river</span><span class="chips"><span class="chip mat tint c-sky"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#wireless"/></svg>Wireless</span></span></figcaption>
-              </figure>
-            </div>
-            <div class="chapter-copy rv">
-              <span class="tile tile-lg mat tint c-sage"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#heart"/></svg></span>
-              <h3 class="h2">Keep every home happy.</h3>
-              <ul class="bullets">
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#rush"/></svg><span><b>Read the signs.</b> A home puts on headphones, picks up a controller or turns on the TV, and a swarm of packets follows a moment later.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#home"/></svg><span><b>Every home has its own taste</b>: movies, live streams, music, video calls, games, shopping and more. Offices live on video calls, game cafés on games.</span></li>
-              </ul>
-              <div class="props" aria-label="Signs that a swarm is coming">
-                <div class="prop mat fiber e1"><img src="images/internet-please/svg/buildings/house-normal-listen-day.svg" data-themed alt="" width="56" height="56" loading="lazy"><span>Headphones</span></div>
-                <div class="prop mat fiber e1"><img src="images/internet-please/svg/buildings/house-heavy-game-day.svg" data-themed alt="" width="56" height="56" loading="lazy"><span>Controller</span></div>
-                <div class="prop mat fiber e1"><img src="images/internet-please/svg/buildings/house-light-watch-day.svg" data-themed alt="" width="56" height="56" loading="lazy"><span>TV</span></div>
-                <div class="prop mat fiber e1"><img src="images/internet-please/svg/buildings/house-normal-scroll-day.svg" data-themed alt="" width="56" height="56" loading="lazy"><span>Phone</span></div>
-              </div>
-            </div>
-          </article>
-
-          <article class="chapter">
-            <div class="chapter-media rv">
-              <figure class="screen mat fiber e2">
-                <video autoplay muted loop playsinline preload="metadata" poster="images/internet-please/clips/economy-poster.jpg" width="780" height="260" aria-label="Happy homes pay coins that go into new cables and devices">
-                  <source src="images/internet-please/clips/economy.webm" type="video/webm">
-                  <source src="images/internet-please/clips/economy.mp4" type="video/mp4">
-                </video>
-                <figcaption class="screen-cap"><span class="label">Every coin counts</span><span class="chips"><span class="chip mat tint c-marigold"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#coin"/></svg>Coins</span></span></figcaption>
-              </figure>
-            </div>
-            <div class="chapter-copy rv">
-              <span class="tile tile-lg mat tint c-marigold"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#coin"/></svg></span>
-              <h3 class="h2">Every coin counts.</h3>
-              <ul class="bullets">
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#earn"/></svg><span><b>Happy homes pay</b> for what they use. Grumpy homes stop paying.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#spend"/></svg><span><b>Spend your coins</b> on cables, devices and upgrades, right where the traffic needs them.</span></li>
-                <li><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#gateway"/></svg><span><b>A rented line costs the most</b>, and the other provider keeps a share of what its homes pay.</span></li>
-              </ul>
-            </div>
-          </article>
-        </div>
       </div>
     </section>
 
@@ -298,8 +208,8 @@
       <div class="rush-stick">
         <div class="rush-bg" aria-hidden="true"></div>
         <div class="rush-art" aria-hidden="true">
-          <img src="images/internet-please/art/key-art-day.webp" alt="" width="2560" height="1440" loading="lazy">
-          <img class="dusk" src="images/internet-please/art/key-art-dusk.webp" alt="" width="2560" height="1440" loading="lazy">
+          <img src="images/internet-please/art/town-day.webp" alt="" width="2560" height="1440" loading="lazy">
+          <img class="dusk" src="images/internet-please/art/town-dusk.webp" alt="" width="2560" height="1440" loading="lazy">
         </div>
         <div class="rush-veil" aria-hidden="true"></div>
         <div class="wrap rush-in">
@@ -311,8 +221,9 @@
             <h2 id="rush-title" class="h2">Then evening comes.</h2>
             <div class="rush-lines" aria-live="polite">
               <p class="lead on" data-line="0">Morning. Your tidy network hums along, one cable at a time.</p>
-              <p class="lead" data-line="1">Afternoon. Offices fill up with video calls. Game cafés start to buzz.</p>
+              <p class="lead" data-line="1">Afternoon. The town keeps growing, and so does the traffic.</p>
               <p class="lead" data-line="2">Evening. Everyone streams at once, and your tidy network starts to sweat.</p>
+              <p class="lead final" data-line="3">How long can your town stay online?</p>
             </div>
             <div class="rush-meter"><span>Traffic</span><span class="well"><span class="fill"></span></span></div>
           </div>
@@ -327,70 +238,62 @@
           <div class="sec-head">
             <p class="kicker label"><span class="dot c-teal" aria-hidden="true"></span>Real cities</p>
             <h2 id="cities-title" class="h2">Start in a quiet Old Town. Win your way to the world.</h2>
-            <p class="lead">Rivers, seas and mountains decide where your cables can go. Every win brings records and badges.</p>
+            <p class="lead">Rivers, seas and mountains decide where your cables can go. Every city has a feel of its own.</p>
           </div>
           <div class="city-nav" aria-label="Scroll cities">
             <button class="mat fiber press" type="button" data-cities="-1" aria-label="Previous city"><svg class="ic" style="transform:scaleX(-1)" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg></button>
-            <button class="mat fiber press" type="button" data-cities="1" aria-label="Next city"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg></button>
+            <button class="mat fiber press" type="button" data-cities="1" aria-label="Next city"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg></button>
           </div>
         </div>
         <div class="cities" data-cities-track tabindex="0" aria-label="Cities in Internet, Please">
           <article class="city mat fiber e2">
-            <img src="images/internet-please/shots/amsterdam-960.webp" srcset="images/internet-please/shots/amsterdam-960.webp 960w, images/internet-please/shots/amsterdam.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Amsterdam in Internet, Please: cables cross the canal rings at the bridges" width="1920" height="1080" loading="lazy">
-            <div class="city-body"><span class="token mat tint c-sky round">1</span><h3>Amsterdam</h3><p>Three rings of canals circle the Dam. Cables cross only at the bridges; Noord waits across the IJ.</p></div>
+            <img src="images/internet-please/shots/old-town-960.webp" srcset="images/internet-please/shots/old-town-960.webp 960w, images/internet-please/shots/old-town.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Old Town: a small town of homes and cables on warm paper" width="1920" height="1080" loading="lazy">
+            <div class="city-body"><h3>Old Town</h3><p>Calm, quiet, plain.</p></div>
           </article>
           <article class="city mat fiber e2">
-            <img src="images/internet-please/shots/berlin-960.webp" srcset="images/internet-please/shots/berlin-960.webp 960w, images/internet-please/shots/berlin.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Berlin in Internet, Please: the Spree splits the town and wireless links cross it" width="1920" height="1080" loading="lazy">
-            <div class="city-body"><span class="token mat tint c-sage round">2</span><h3>Berlin</h3><p>The Spree cuts the city in two. Cables stop at the water; wireless crosses it.</p></div>
+            <img src="images/internet-please/shots/amsterdam-960.webp" srcset="images/internet-please/shots/amsterdam-960.webp 960w, images/internet-please/shots/amsterdam.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Amsterdam: homes on both sides of the water linked by a wireless hop" width="1920" height="1080" loading="lazy">
+            <div class="city-body"><h3>Amsterdam</h3><p>Chill, free, open.</p></div>
           </article>
           <article class="city mat fiber e2">
-            <img src="images/internet-please/shots/venice-960.webp" srcset="images/internet-please/shots/venice-960.webp 960w, images/internet-please/shots/venice.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Venice in Internet, Please: islands in a lagoon linked by wireless hops" width="1920" height="1080" loading="lazy">
-            <div class="city-body"><span class="token mat tint c-marigold round">3</span><h3>Venice</h3><p>One causeway to the mainland, two bridges over the Grand Canal. Every other island is a hop over the lagoon.</p></div>
+            <img src="images/internet-please/shots/istanbul-960.webp" srcset="images/internet-please/shots/istanbul-960.webp 960w, images/internet-please/shots/istanbul.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Istanbul: a golden city split by a deep blue strait" width="1920" height="1080" loading="lazy">
+            <div class="city-body"><h3>Istanbul</h3><p>Warm, rich, busy.</p></div>
           </article>
           <article class="city mat fiber e2">
-            <img src="images/internet-please/shots/new-york-960.webp" srcset="images/internet-please/shots/new-york-960.webp 960w, images/internet-please/shots/new-york.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="New York in Internet, Please: a long thin Manhattan between rivers" width="1920" height="1080" loading="lazy">
-            <div class="city-body"><span class="token mat tint c-coral round">4</span><h3>New York</h3><p>Manhattan is long and thin, and every other borough is across a river.</p></div>
+            <img src="images/internet-please/shots/rio-960.webp" srcset="images/internet-please/shots/rio-960.webp 960w, images/internet-please/shots/rio.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Rio de Janeiro: homes between green mountains and the sea" width="1920" height="1080" loading="lazy">
+            <div class="city-body"><h3>Rio de Janeiro</h3><p>Lush, loud, joyful.</p></div>
           </article>
           <article class="city mat fiber e2">
-            <img src="images/internet-please/shots/hong-kong-960.webp" srcset="images/internet-please/shots/hong-kong-960.webp 960w, images/internet-please/shots/hong-kong.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Hong Kong in Internet, Please: Central squeezed between the Peak and the harbour" width="1920" height="1080" loading="lazy">
-            <div class="city-body"><span class="token mat tint c-plum round">5</span><h3>Hong Kong</h3><p>Central is a strip between the Peak and the harbour. Kowloon is one hop away.</p></div>
+            <img src="images/internet-please/shots/san-francisco-960.webp" srcset="images/internet-please/shots/san-francisco-960.webp 960w, images/internet-please/shots/san-francisco.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="San Francisco: a lilac peninsula with a bay of water around it" width="1920" height="1080" loading="lazy">
+            <div class="city-body"><h3>San Francisco</h3><p>Foggy, steep, clever.</p></div>
+          </article>
+          <article class="city mat fiber e2">
+            <img src="images/internet-please/shots/sydney-960.webp" srcset="images/internet-please/shots/sydney-960.webp 960w, images/internet-please/shots/sydney.webp 1920w" sizes="(max-width: 960px) 82vw, 46vw" alt="Sydney: a harbour of coves, with a cable being drawn" width="1920" height="1080" loading="lazy">
+            <div class="city-body"><h3>Sydney</h3><p>Sunny, blooming, outdoor.</p></div>
           </article>
         </div>
-      </div>
-    </section>
-
-    <!-- Packets -->
-    <section class="sec sunk" aria-labelledby="packets-title">
-      <div class="wrap">
-        <div class="sec-head">
-          <p class="kicker label"><span class="dot c-marigold" aria-hidden="true"></span>What flows through the cables</p>
-          <h2 id="packets-title" class="h2">Every video, song, call and game is a little packet.</h2>
-          <p class="lead">The glyph, not the colour, tells them apart, so the town reads at a glance in any light.</p>
-        </div>
-        <div class="packets" data-packets></div>
       </div>
     </section>
 
     <!-- Play your way -->
-    <section class="sec" aria-labelledby="play-title">
+    <section class="sec sunk" aria-labelledby="play-title">
       <div class="wrap">
         <div class="sec-head">
           <p class="kicker label"><span class="dot c-plum" aria-hidden="true"></span>Play your way</p>
-          <h2 id="play-title" class="h2">Calm when you want it. Wild when the town wakes up.</h2>
+          <h2 id="play-title" class="h2">Calm when you want it. Busy when the town wakes up.</h2>
         </div>
         <div class="trio">
           <div class="card mat fiber e2 rv">
-            <span class="tile mat tint c-sky"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#pause"/></svg></span>
+            <span class="tile mat tint c-sky"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#pause"/></svg></span>
             <h3>Pause or speed up</h3>
-            <p>Stop the clock to plan the next cable, or fast-forward through a quiet afternoon. Any time.</p>
+            <p>Stop the clock to plan your next cable, or fast-forward through a quiet afternoon. At any time.</p>
           </div>
           <div class="card mat fiber e2 rv">
-            <span class="tile mat tint c-marigold"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#moon"/></svg></span>
+            <span class="tile mat tint c-marigold"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#moon"/></svg></span>
             <h3>Day and Dusk themes</h3>
-            <p>Soft music that follows the time of day, and a chime for delivered packets. Try the switch up top: this site has both themes too.</p>
+            <p>Soft music that follows the time of day, and a chime for every delivered packet. This site has both themes too: try the switch up top.</p>
           </div>
           <div class="card mat fiber e2 rv">
-            <span class="tile mat tint c-sage"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#unplugged"/></svg></span>
+            <span class="tile mat tint c-sage"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#unplugged"/></svg></span>
             <h3>No internet needed</h3>
             <p>Single player and fully offline, ready for a train ride or a long flight.</p>
           </div>
@@ -398,31 +301,29 @@
       </div>
     </section>
 
-    <div class="tube rev" aria-hidden="true" data-tube></div>
-
     <!-- Studio and projects -->
-    <section id="studio" class="sec sunk" aria-labelledby="studio-title">
+    <section id="studio" class="sec" aria-labelledby="studio-title">
       <div class="wrap studio">
         <div class="studio-copy">
           <i class="mascot rv" aria-hidden="true"></i>
           <p class="kicker label"><span class="dot c-sage" aria-hidden="true"></span>The studio</p>
           <h2 id="studio-title" class="h2">Designed by a network engineer. Made for everyone.</h2>
-          <p class="lead">Firewall Games is a small independent studio. We make games that are easy to pick up, hard to put down, and kind to look at. Internet, Please turns the real rules of the internet into a calm, cute puzzle anyone can play.</p>
+          <p class="lead">Firewall Games is a small independent studio. We make games that are easy to pick up and kind to look at. Internet, Please turns the way the internet works into a calm, cute puzzle anyone can play.</p>
         </div>
         <div id="projects" class="projects">
           <p class="label">Projects</p>
           <a class="project featured mat fiber e2 press" href="internet-please.html">
-            <img class="project-art" src="images/internet-please/art/key-art-day-1280.webp" alt="" width="1280" height="720" loading="lazy" style="object-position:20% 60%">
+            <img class="project-art" src="images/internet-please/art/library-hero.webp" alt="" width="2560" height="827" loading="lazy" style="object-position:50% 70%">
             <div><h3>Internet, Please</h3><p>A minimalist game about bringing the internet to a growing town. Coming to Steam.</p></div>
-            <svg class="ic go" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg>
+            <svg class="ic go"  aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg>
           </a>
           <a class="project mat fiber e1 press" href="deadwave.html">
             <img class="project-art" src="images/presskit/vlcsnap-2026-05-19-11h23m43s628.png" alt="" width="1920" height="1080" loading="lazy">
             <div><h3>Deadwave</h3><p>Our arcade co-op zombie shooter for PC, built in Unreal Engine 5. Wave survival with friends and PvP lobbies.</p></div>
-            <svg class="ic go" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg>
+            <svg class="ic go"  aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg>
           </a>
           <div class="project mat fiber e1">
-            <span class="project-ph"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#lock"/></svg></span>
+            <span class="project-ph"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#lock"/></svg></span>
             <div><h3>Toon Tanks</h3><p>A cartoon tank battler prototype, exploring family-friendly game loops.</p></div>
             <span></span>
           </div>
@@ -430,33 +331,19 @@
       </div>
     </section>
 
-    <!-- Newsletter and contact -->
-    <section id="contact" class="sec" aria-labelledby="news-title">
+    <section class="sec-tight" aria-labelledby="cta-title">
       <div class="wrap">
-        <div class="signup mat fiber">
-          <div>
-            <div class="sec-head" style="margin-bottom:28px">
-              <p class="kicker label"><span class="dot c-coral" aria-hidden="true"></span>Stay in the loop</p>
-              <h2 id="news-title" class="h2">Get the launch news first.</h2>
-              <p class="lead">Release news, playtest invites and the occasional behind-the-scenes look. No spam, unsubscribe any time.</p>
+        <div class="cta-burst mat e3 rv">
+          <div class="cta-copy">
+            <p class="kicker label"><span class="dot c-coral" aria-hidden="true"></span>Coming to Steam</p>
+            <h2 id="cta-title" class="h2">Every home is waiting.</h2>
+            <p class="lead">Wishlist Internet, Please on Steam and hear the moment it is out.</p>
+            <div class="btn-row">
+              <a class="btn btn-lg mat tint c-coral press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener"><svg class="ic"  aria-hidden="true"><use href="images/internet-please/icons.svg#heart"/></svg>Wishlist on Steam</a>
+              <a class="btn btn-lg mat fiber press" href="https://x.com/FirewaIIGames" target="_blank" rel="noopener">Follow on X</a>
             </div>
-            <form action="https://formspree.io/f/meoylygj" class="form" method="POST" data-newsletter>
-              <div class="field"><label for="nl-name">Name</label><input class="input" id="nl-name" name="name" autocomplete="name" placeholder="Your name (optional)"></div>
-              <div class="field"><label for="nl-email">Email</label><input class="input" id="nl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
-              <label class="check"><input type="checkbox" name="newsletterConsent" value="yes" required><span><b>Send me newsletters</b><br>I agree to receive newsletters from Firewall Games.</span></label>
-              <label class="check"><input type="checkbox" name="privacyPolicyAgreement" value="yes" required><span><b>I agree to the privacy policy</b><br>I have read the <a href="privacy-policy.html">privacy policy</a>.</span></label>
-              <div class="btn-row"><button class="btn mat tint c-coral press" type="submit">Subscribe</button></div>
-              <p class="form-status" aria-live="polite"></p>
-              <p class="fineprint">This form is powered by Formspree and follows their <a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">privacy policy</a>. Your data may be stored and processed for communication purposes in line with GDPR and similar laws.</p>
-            </form>
           </div>
-          <div class="links">
-            <p class="label">Find us</p>
-            <a class="link-row mat fiber e1 press" href="https://store.steampowered.com/app/5462940/Internet_Please/" target="_blank" rel="noopener"><span class="tile mat tint c-sky"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 2a10 10 0 0 0-9.96 9.04l5.35 2.21a2.83 2.83 0 0 1 1.6-.49c.06 0 .11 0 .17.01l2.4-3.47v-.05a3.78 3.78 0 1 1 3.78 3.78h-.09l-3.41 2.44c0 .04.01.08.01.13a2.84 2.84 0 0 1-5.66.29L2.2 14.49A10 10 0 1 0 12 2zm-5.92 14.64l-1.72-.71a2.13 2.13 0 0 0 3.86.6 2.13 2.13 0 0 0-1.03-2.82l1.78.74a1.57 1.57 0 1 1-2.89 2.19zm9.68-5.39a2.52 2.52 0 1 0-2.52-2.52 2.52 2.52 0 0 0 2.52 2.52z"/></svg></span><span>Steam<small>Internet, Please</small></span><svg class="ic go" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg></a>
-            <a class="link-row mat fiber e1 press" href="https://x.com/FirewaIIGames" target="_blank" rel="noopener"><span class="tile mat tint c-plum"><svg class="ic" viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.78L17.75 3zm-1.08 16.17h1.7L7.4 4.74H5.58l11.1 14.43z"/></svg></span><span>X<small>@FirewaIIGames</small></span><svg class="ic go" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg></a>
-            <a class="link-row mat fiber e1 press" href="https://firewallgames.itch.io/" target="_blank" rel="noopener"><span class="tile mat tint c-coral"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#play"/></svg></span><span>itch.io<small>firewallgames.itch.io</small></span><svg class="ic go" aria-hidden="true"><use href="images/internet-please/icons.svg#next"/></svg></a>
-            <div class="link-row mat fiber e1"><span class="tile mat tint c-marigold"><svg class="ic" aria-hidden="true"><use href="images/internet-please/icons.svg#ping"/></svg></span><span>Email<small><svg class="email-svg" viewBox="0 0 210 20" role="img" aria-label="support at firewallgames dot dev"><text x="0" y="15" font-family="Outfit, sans-serif" font-weight="700" font-size="14" fill="currentColor">support @ firewallgames.dev</text></svg></small></span></div>
-          </div>
+          <img class="cta-art" src="images/internet-please/art/vertical-capsule.webp" alt="Internet, Please: a pleading home with headphones under a network plug" width="748" height="896" loading="lazy">
         </div>
       </div>
     </section>
@@ -470,7 +357,7 @@
         <a class="brand" href="index.html"><i class="brand-mark" aria-hidden="true"></i><span>Firewall Games</span></a>
         <nav class="ftr-links" aria-label="Footer">
           <a href="internet-please.html">Internet, Please</a>
-          <a href="internet-please.html#press">Press</a>
+          <a href="press.html">Press</a>
           <a href="deadwave.html">Deadwave</a>
           <a href="privacy-policy.html">Privacy</a>
         </nav>
