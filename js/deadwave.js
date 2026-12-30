@@ -172,7 +172,7 @@
           } catch (e) {
             // ignore JSON parse errors
           }
-          setStatus('Signup failed. Please try again or email support@firewallgames.dev.', 'error');
+          setStatus('Signup failed. Please try again in a moment.', 'error');
         }).catch(() => {
           setStatus('Network error. Please check your connection and try again.', 'error');
         });
