@@ -619,34 +619,7 @@
       margin-bottom: 24px;
     }
 
-    /*
-      Spam-safe email:
-      - The email address is NOT present anywhere as plain text in the HTML.
-      - It is rendered entirely via CSS content: attr(), keeping it invisible to
-        basic scrapers that parse the DOM or search for "@" in markup.
-      - The href uses HTML character entities so "mailto:" and "@" don't appear
-        as literal strings in the source.
-    */
-    .contact-email {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: 'Rajdhani', sans-serif;
-      font-size: 1.1rem;
-      font-weight: 600;
-      color: var(--brand-light);
-      text-decoration: none;
-      border-bottom: 1px solid var(--brand-dark);
-      padding-bottom: 2px;
-      transition: color 0.18s, border-color 0.18s;
-    }
-
-    .contact-email:hover { color: #fff; border-color: var(--brand-light); }
-
-    /* Renders "social@firewallgames.dev" — exists only in CSS, not in HTML source */
-    .contact-email::before {
-      content: attr(data-user) "@" attr(data-domain);
-    }
+    .email-img { display: inline-block; height: 28px; width: auto; vertical-align: middle; }
 
     /* ═══════════════════════════════════════
        Footer
@@ -995,19 +968,7 @@
       <div class="contact-card">
         <h3>Mr. Firewall — Solo Developer</h3>
         <p>For review copies, interviews, or any press inquiries, reach out directly:</p>
-        <!--
-          Spam protection: the email address is not present as plain text anywhere in this file.
-          - href uses HTML character entities (no "mailto:" or "@" as literal strings in source)
-          - The visible text is injected by CSS via content: attr() — invisible to DOM scrapers
-          - data-user and data-domain are split to avoid the full address appearing in one attribute
-        -->
-        <a class="contact-email"
-           href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#111;&#99;&#105;&#97;&#108;&#64;&#102;&#105;&#114;&#101;&#119;&#97;&#108;&#108;&#103;&#97;&#109;&#101;&#115;&#46;&#100;&#101;&#118;"
-           data-user="social"
-           data-domain="firewallgames.dev"
-           aria-label="Email: social at firewallgames dot dev">
-          &#9993;
-        </a>
+        <img class="email-img" src="images/email/c3-light.png" alt="Press contact email address, shown as an image" width="199" height="28" loading="lazy">
       </div>
     </div>
   </section>

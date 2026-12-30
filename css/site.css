@@ -510,7 +510,8 @@ main { display: block; }
 .link-row .tile .ic { width: 22px; height: 22px; }
 .link-row small { display: block; font-size: 12px; font-weight: 500; color: var(--ink-muted); }
 .link-row .go { margin-left: auto; color: var(--ink-muted); }
-.email-svg { height: 20px; width: auto; color: var(--ink); }
+.email-img { display: inline-block; height: 1.75em; width: auto; vertical-align: -.5em; }
+[data-theme="dusk"] .email-img { filter: invert(1); }
 
 /* ---------- footer ---------- */
 .ftr { position: relative; padding: 0 0 40px; overflow: hidden; }
@@ -688,7 +689,7 @@ main { display: block; }
 /* ---------- press kit ---------- */
 .asset .thumb.contain { background: var(--ground-sunk); }
 .page-hero .link-row { padding: 10px 16px; }
-.link-row .email-svg { display: inline-block; vertical-align: -4px; margin-left: 6px; }
+.link-row .email-img { margin-left: 4px; }
 
 @media (max-width: 960px) {
   .intro-in, .cta-burst, .studio, .about, .ghero-copy, .rush-in { grid-template-columns: minmax(0, 1fr); }
